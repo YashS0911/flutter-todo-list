@@ -1,14 +1,14 @@
 # Flutter-Task-Manager
 
 
-This is a daily task manager application project created in flutter. Get it from [GitHub Release](https://github.com/YashS0911/flutter-task-manager/releases/todo-android.apk).
+This is a daily task manager application project created in flutter.
 
 
 ## Getting Started
 
 Step-1: Download or clone this repository -
 
-    git clone https://github.com/YashS0911/flutter-task-manager.git
+    git clone https://github.com/YashS0911/flutter-todo-list.git
 
 Step-2: Go to project root and execute the following command in console to get the required dependencies -
 
